@@ -14,7 +14,7 @@ import utils.points.nextTopRight
 private val result = mutableSetOf<String>()
 private val memo = mutableSetOf<String>()
 
-fun calculateSquaresRecursive(input: List<String>): Int {
+internal fun calculateSquaresRecursive(input: List<String>): Int {
     val lastY = input.lastIndex
     val lastX = input.first().lastIndex
     checkSquare(

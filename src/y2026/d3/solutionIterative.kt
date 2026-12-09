@@ -1,6 +1,6 @@
 package y2026.d3
 
-fun calculateSquaresIterativePart1(input: List<String>): Int {
+internal fun calculateSquaresIterativePart1(input: List<String>): Int {
     var count = 0
     val trees = parse(input)
     trees.forEach { (y, line) -> // for each bucket
@@ -17,7 +17,7 @@ fun calculateSquaresIterativePart1(input: List<String>): Int {
     return count
 }
 
-fun calculateSquaresIterativePart2(input: List<String>): Int {
+internal fun calculateSquaresIterativePart2(input: List<String>): Int {
     var count = 0
     val trees = parse(input)
     trees.entries.forEachIndexed { lineIndex, (y, line) -> // for each bucket
